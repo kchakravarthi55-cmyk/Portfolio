@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">SHWETHA FAB logo</title>
+  <desc id="desc">Blue and red SF mark with green base curve.</desc>
+  <rect width="1000" height="1000" fill="#fff"/>
+  <ellipse cx="290" cy="124" rx="86" ry="124" fill="#1000ff"/>
+  <ellipse cx="710" cy="124" rx="86" ry="124" fill="#ff0904"/>
+  <path d="M5 256c170 51 318 59 453-66l24 374-56 311-75-16-130-431C151 304 106 286 5 256Z" fill="#1000ff"/>
+  <path d="M995 256c-170 51-318 59-453-66l-24 374 56 311 75-16 130-431c70-124 115-142 216-172Z" fill="#ff0904"/>
+  <path d="M379 382c-40-24-83-10-92 38-8 42 20 67 78 82 59 16 92 46 92 112 0 75-58 109-127 88-24-7-43-18-59-34" fill="none" stroke="#fff" stroke-width="44" stroke-linecap="round"/>
+  <path d="M644 388l-56-22-54 204 89 64" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 704c102 63 242 74 340 0" fill="none" stroke="#00df09" stroke-width="48" stroke-linecap="round"/>
+  <path d="M349 858c-48-12-90-29-124-53 140 58 405 58 550 0-35 24-77 41-125 53" fill="none" stroke="#00df09" stroke-width="58" stroke-linecap="round"/>
+</svg>
